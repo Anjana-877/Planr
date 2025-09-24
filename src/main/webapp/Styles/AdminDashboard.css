@@ -1,0 +1,67 @@
+@charset "UTF-8";
+
+
+body {
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+.dashboard-container {
+    display: flex; /* Use flexbox to arrange cards */
+    flex-wrap: wrap; /* Allow cards to wrap to the next line */
+    justify-content: space-between; /* Space out the cards evenly */
+    padding: 20px 30px 10px 30px;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --primary-text-color: #1d1d1f;
+  --secondary-text-color: #000;
+  --third-text-color: #ffffff;
+  --body-background-color: #f5f5f5;
+  --header-background-color: #fbfbfdcc;
+  --button-text-color: #f8fafc;
+  --button-background-color: #020617;
+}
+
+.card {
+    background-color: white;
+    border-radius: 8px; 
+    box-shadow: 0px  0px 10px 5px rgba(0, 0, 0, 0.05); 
+    padding: 20px;
+    margin: 10px;
+    width: calc(50% - 20px); 
+    text-align: center; 
+    transition: box-shadow 0.3s ease; 
+}
+
+.card:hover {
+    box-shadow: 0px  0px 10px 5px rgba(0, 0, 0, 0.1); 
+}
+
+.card-icon {
+    width: 100px;
+    height: auto; 
+    margin-bottom: 10px; 
+}
+
+.card-title {
+	font-family: 'Montserrat', sans-serif;
+	font-weight: 500;
+    font-size: 1.5em; 
+    color: #333; 
+    margin: 10px 0;
+}
+
+.card-count {
+    font-size: 2em; 
+    color: #007BFF; 
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+}

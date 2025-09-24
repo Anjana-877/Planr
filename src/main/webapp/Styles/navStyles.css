@@ -1,0 +1,103 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Grey+Qo&display=swap");
+/* .montserrat-<uniquifier> {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+  } */
+
+/* 
+  .grey-qo-regular {
+  font-family: "Grey Qo", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+*/
+
+/*
+ Clear Browser Cache
+	Hard refresh:
+	•	Windows: Ctrl + F5
+	•	macOS: Cmd + Shift + R
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-text-color: #1d1d1f;
+  --secondary-text-color: #000;
+  --third-text-color: #ffffff;
+  --body-background-color: #f5f5f5;
+  --header-background-color: #fbfbfdcc;
+  --button-text-color: #f8fafc;
+  --button-background-color: #020617;
+}
+
+Body {
+  background-color: var(--background-color);
+}
+
+.header {
+  display: flex;
+  width: 100%;
+  padding: 6px 10%;
+  background-color: transparent;
+  z-index: 1000;
+  position: fixed;
+  top: 0;
+  transition: box-shadow 0.3s ease;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+}
+
+
+.logo > a{
+  text-decoration: none;
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* .navTitles {
+  
+} */
+.header .navbar .navTitles ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header .navbar .navTitles ul li a:first-child,
+.header .navbar .navTitles ul li a:nth-child(2),
+.header .navbar .navTitles ul li a:nth-child(3) {
+  margin-left: 35px;
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.header .navbar .navTitles ul li a:hover {
+  color: #441b06;
+}
+
+.bx-user {
+  font-size: 15px;
+  cursor: pointer;
+}

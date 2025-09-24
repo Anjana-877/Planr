@@ -1,0 +1,174 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --primary-text-color: #1d1d1f;
+  --secondary-text-color: #000;
+  --third-text-color: #ffffff;
+  --body-background-color: #f5f5f5;
+  --header-background-color: #fbfbfdcc;
+  --button-text-color: #f8fafc;
+  --button-background-color: #020617;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main container to hold sidebar and content */
+.container {
+  display: flex;
+  height: 100vh; /* Full height of the viewport */
+  width: 100%;
+}
+
+/* Sidebar styling */
+.sidebar {
+  width: 300px;
+  background: #f5f5f5;
+  backdrop-filter: blur(7px);
+  padding: 12px;
+  position: fixed; /* Fixes the sidebar to the left */
+  height: 100%;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column; /* nnnnnnnnnnnnnnnnnnnnn */
+}
+
+.logo a {
+  text-decoration: none;
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  cursor: pointer;
+  padding-left: 20px;
+}
+
+.AdmindetailsContainer {
+  width: 100%;
+  /* background-color: #fff; */
+  padding: 10px 20px;
+  border-radius: 12px;
+  /* box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.05); */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+.bxs-user-circle {
+  font-size: 80px;
+}
+.adminDetails {
+  margin-top: 15px;
+}
+.adminDetails h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+.adminDetails h4 {
+  font-size: 11px;
+  font-weight: 400;
+}
+.adminDetails h3,
+.adminDetails h4 {
+  text-align: center;
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+}
+.adminNav {
+  border-radius: 12px;
+  /* background-color: #fff; */
+  /* box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.05); */
+  margin-top: 30px;
+}
+.adminNav ul {
+  list-style: none;
+}
+
+.adminLogout {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  right: 12px;
+}
+
+.adminNav ul li,
+.adminLogout a {
+  text-align: center;
+  padding: 14px 0;
+  border-radius: 12px;
+  padding-left: 20px;
+  transition: all 0.3s ease;
+}
+.adminNav ul li:hover {
+  background-color: #dbdbdb;
+}
+.adminNav ul li a,
+.adminLogout a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.adminNav ul li a i,
+.adminLogout a i {
+  font-size: 15px;
+  color: var(--primary-text-color);
+  transition: all 0.3s ease;
+}
+
+.adminNav ul li a i:hover,
+.adminNav ul li a h3:hover {
+  color: #441b06;
+}
+
+.adminNav ul li a h3,
+.adminLogout a h3 {
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.adminLogout {
+  border-radius: 12px;
+  /* background-color: #fff; */
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.adminLogout:hover {
+  background-color: #dbdbdb;
+}
+.adminLogout a h3,
+.adminLogout a i {
+    color: var(--primary-text-color);
+}
+/* Main content styling */
+.main-content {
+  height: 100vh;
+  width: 100%;
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.844);
+  backdrop-filter: blur(7px);
+  margin-left:300px;
+}
+
+.main-content .adminMainTitle {
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  padding: 20px 0px 20px 30px;
+  position: sticky;
+  left: 0;
+  top: 0;
+  right: 0;
+  background-color: hsla(0, 0%, 100%, 0.7);
+  border-bottom: 1px solid #e2e2e2;
+  backdrop-filter: saturate(180%) blur(20px);
+}

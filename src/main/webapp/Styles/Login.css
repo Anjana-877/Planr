@@ -1,0 +1,155 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Grey+Qo&display=swap");
+:root {
+  --primary-text-color: #1d1d1f;
+  --secondary-text-color: #000;
+  --third-text-color: #ffffff;
+  --body-background-color: #f5f5f5;
+  --header-background-color: #fbfbfdcc;
+  --button-text-color: #f8fafc;
+  --button-background-color: #020617;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.loginMain {
+  height: 100vh;
+  width: 100%;
+  background-image: url("../Assets/heroBackground1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.loginWrapper {
+  width: 400px;
+  height: fit-content;
+  padding: 12px 0;
+  background-color: rgba(216, 216, 216, 0.764);
+  backdrop-filter: blur(7px);
+  border-radius: 15px;
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.loginWrapper .bx-x {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  text-decoration: none;
+}
+
+.bx-x {
+  font-size: 25px;
+  font-weight: 400;
+  color: rgba(85, 85, 85, 0.684);
+}
+
+.loginContainer {
+  /* background-color: rgb(255, 255, 255); */
+  width: 90%;
+  height: 90%;
+}
+.logoTitle {
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.topLogo h4 {
+  margin-top: 25px;
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.loginFormSection {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.loginFormSection form label {
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  margin-top: 100px;
+}
+
+.loginFormSection input {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 8px 8px;
+  width: 100%;
+  border: 1px solid rgba(152, 152, 152, 0.143);
+  border-radius: 7px;
+}
+
+.loginFormSection input:focus {
+  outline: none;
+  border: 1px solid #441b067b;
+  box-shadow: 0 0 5px #441b064f;
+}
+
+.logInInput {
+  background-color: rgba(128, 128, 128, 0.144);
+  margin-bottom: 10px;
+}
+
+.loginButton {
+  margin-top: 5px;
+  background-color: #441b06;
+}
+
+.loginButton {
+  color: var(--button-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.divider {
+  margin-top: 15px;
+  width: 100%;
+  height: 1px;
+  background-color: rgb(191, 191, 191);
+}
+
+.signUpSection {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.signUpSection p {
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.signUpSection a {
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}

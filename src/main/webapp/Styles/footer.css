@@ -1,0 +1,87 @@
+footer {
+    background-color: #1c1c1c; /* Darker background for professionalism */
+    color: white;
+    padding: 60px 10%;  
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping for smaller screens */
+    justify-content: space-between;
+    align-items: flex-start; /* Align items to the top */
+    max-width: 1200px; /* Center the footer */
+ 
+}
+
+.footer-logo {
+    font-family: "Montserrat", sans-serif;
+    font-size: 28px; /* Increased font size */
+    font-weight: 700;
+    color: white; /* Logo color */
+    margin-bottom: 20px; /* Space below logo */
+}
+
+.footer-contact {
+    margin-top: 10px; /* Space between logo and contact details */
+}
+
+.footer-email,
+.footer-address {
+    margin: 0; /* Reset margin for paragraphs */
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px; /* Font size for email and address */
+    color: white; /* Color for email and address */
+    font-weight: 300; /* Light font weight for email and address */
+}
+
+.footer-links {
+    margin: 0 20px; /* Space around link sections */
+}
+
+.footer-links h4 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px; /* Header size */
+    font-weight: 600; /* Slightly bolder for headers */
+    margin-bottom: 15px; /* Increased space below header */
+}
+
+.footer-link {
+    text-decoration: none;
+    color: white; /* Link color */
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px; /* Font size for links */
+    transition: color 0.3s;
+    display: block; /* Block display for easier clicking */
+    margin: 10px 0; /* Space between links */
+}
+
+.footer-link:hover {
+    color: #00bfff; /* Change color on hover */
+}
+
+.footer-socials {
+    text-align: center; /* Center align the social icons */
+}
+
+.footer-socials h4 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px; /* Header size */
+    font-weight: 600; /* Slightly bolder for headers */
+    margin-bottom: 15px; /* Increased space below header */
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center; /* Center the icons */
+}
+
+.social-icon {
+    color: white;
+    font-size: 24px; /* Size of the icons */
+    transition: color 0.3s;
+    margin: 0 10px; /* Space between icons */
+}
+
+.social-icon:hover {
+    color: #00bfff; /* Change color on hover */
+}

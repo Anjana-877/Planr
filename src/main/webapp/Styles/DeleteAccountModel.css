@@ -1,0 +1,126 @@
+@charset "UTF-8";
+
+/* Modal Background */
+#deleteModal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Slightly transparent background */
+    display: none; /* Hidden by default */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(6px); /* Gentle blur for background */
+    transition: all 0.3s ease-in-out;
+}
+
+/* Modal Content */
+.modal-content {
+    background: #f9f9f9; /* Light background */
+    padding: 25px;
+    border-radius: 10px;
+    width: 400px;
+    max-width: 90%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Soft shadow for a light mode effect */
+    text-align: center;
+    position: relative;
+    border: 1px solid rgba(0, 0, 0, 0.05); /* Thin, subtle border */
+    animation: popUp 0.3s ease-in-out;
+    font-family: "Montserrat", sans-serif; /* Set font to Montserrat */
+}
+
+/* Modal Pop-up Animation */
+@keyframes popUp {
+    0% {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Close Button */
+.closeDeleteModelButton {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #333; /* Neutral color for light mode */
+    transition: color 0.3s ease;
+}
+
+.closeDeleteModelButton:hover {
+    color: #ff5252; /* Subtle red hover effect */
+}
+
+/* Modal Heading */
+.modal-content h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #333; /* Dark text for headings */
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Modal Paragraph */
+.modal-content p {
+    font-size: 16px;
+    color: #555; /* Neutral color for description */
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+/* Input Styles */
+.modal-content input[type="password"] {
+    width: 100%;
+    padding: 12px 18px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(0, 0, 0, 0.1); /* Light border */
+    border-radius: 6px;
+    background: #fff;
+    color: #333;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.modal-content input[type="password"]:focus {
+    border-color: #007bff; /* Soft blue focus effect */
+}
+
+/* Confirm Button */
+.delete-button {
+    background-color: #007bff; /* Modern blue color */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif; /* Montserrat font */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.delete-button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05); /* Slight zoom-in hover effect */
+}
+
+/* Add media query for responsiveness */
+@media (max-width: 480px) {
+    .modal-content {
+        width: 90%;
+    }
+    .closeDeleteModelButton {
+        top: 8px;
+        right: 8px;
+    }
+}

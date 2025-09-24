@@ -1,0 +1,117 @@
+@charset "UTF-8";
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-text-color: #1d1d1f;
+  --secondary-text-color: #000;
+  --third-text-color: #ffffff;
+  --body-background-color: #f5f5f5;
+  --header-background-color: #fbfbfdcc;
+  --button-text-color: #f8fafc;
+  --button-background-color: #020617;
+}
+.eventContainer {
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-top: 80px;
+  margin-bottom: 20px;
+}
+.eventTitle {
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 35px;
+  font-weight: 600;
+}
+.eventCardSection {
+  width: 100%;
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+  gap:20px;
+}
+
+.eventItemWrapper {
+  width: 380px;
+  height: 400px;
+  border-radius: 15px;
+  padding: 10px;
+  background-color: #f5f5f5;
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.eventItemWrapper:hover {
+  transform: scale(1.01);
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.15);
+}
+.eventItemContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+.eventImage img {
+  width: 100%;
+  height: 300px;
+  border-radius: 10px;
+}
+.eventDetails {
+  margin-top: 10px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.eventName {
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.eventLocation {
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.eventPrice {
+  color: var(--primary-text-color);
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.bookNowButton {
+	display:flex;
+	
+	color: #f5f5f5;
+	border-radius: 50%;
+	height: 40px;
+	width: 40px;
+	border: none;
+	box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.1);
+  	background-color: #441b06;
+  	padding: 5px;
+  	cursor: pointer;
+  	align-items: center;
+  	justify-content: center;
+}
+
+.bookNowButton .bx-plus {
+  font-size: 25px;
+  border-radius: 50%;
+
+}
+
+
